@@ -12,6 +12,10 @@
 Zhou C., Liu M., Rosenheim B. E., Bianchi T. S., Zhang N. H., Cai X., Zhang Q., Wang X. "Warming substantially amplifies Antarctic coastal polynyas as key carbon sinks." *Proceedings of the National Academy of Sciences* 2025; 122(51): e2511585122.
 [doi:10.1073/pnas.2511585122](https://doi.org/10.1073/pnas.2511585122) · [Europe PMC](https://europepmc.org/article/PMC/PMC12745692).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary Data 3 (`pnas.2511585122.sd03-original-v1.xlsx`, one sheet) is the paper's sediment database: 2,012 rows and 23 columns (core ID, depth, age, OC%, Corg/Ntot, δ13C, grain size, …, `Fmar`, `Fterr`, `Fmar_sd`, `Fterr_sd`). `sd03.csv` is the whole sheet, transcribed with the paper's column names plus `sheet_row` (the Excel row).
@@ -206,7 +210,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This study was funded by the National Natural Science Foundation of China (Grant Nos. 42476127, 42577530, and 42521004), Science and Technology Projects of Xizang Autonomous Region, China (XZ202501ZY0091), China Postdoctoral Science Foundation (2022M720005), and Beijing Natural Science Foundation (8244068) and supported by the High-Performance Computing Platform of Peking University. The OSU-MGR NSF Grant number is OCE-1558679. M.L. was also supported by the Fundamental Research Funds for the Central Universities (7100604874), Laboratory for Earth Surface Processes, Ministry of Education, Peking University. C.Z. also acknowledges support from Peking University-BHP Carbon and Climate Wei-Ming PhD Scholars (WM202409)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
