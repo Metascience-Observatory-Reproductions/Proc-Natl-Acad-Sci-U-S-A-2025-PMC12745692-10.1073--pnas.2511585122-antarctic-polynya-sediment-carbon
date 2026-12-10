@@ -97,7 +97,7 @@ First and last rows of selected stretches, from `compare.csv` (generated values 
 - Why the sheet's standard deviations are generator output: the paper does not define them, and the sheet gives no source. Possible explanations include placeholder values, an assumed uncertainty, or values meant to be replaced.
 - Why 183 stream positions are unused and why DG12-04 reuses 37 positions of other cores.
 - Why `Fmar` follows a 4–15 line rather than the quoted end-members or MixSIAR, and whether MixSIAR was run.
-- The other 20 columns. The corpus screen (GPU, deep matching; the screen's run record) tested 1,775 sequences of this sheet and filed only the blocks of `Fmar_sd` and `Fterr_sd`. A CPU rerun on the other 20 columns (`screen/cpu_rerun_other_20_columns.json`, input `screen/sd03_other_columns.csv`) found no hit, but it hit its 600 s limit, so it is incomplete. No other column is claimed to match a generator; `Fmar` and `Fterr` are explained by Corg/Ntot (check 2).
+- The other 20 columns. The corpus screen (GPU, deep matching) tested 1,775 sequences of this sheet and filed only the blocks of `Fmar_sd` and `Fterr_sd`. A CPU rerun on the other 20 columns (`screen/cpu_rerun_other_20_columns.json`, input `screen/sd03_other_columns.csv`) found no hit, but it hit its 600 s limit, so it is incomplete. No other column is claimed to match a generator; `Fmar` and `Fterr` are explained by Corg/Ntot (check 2).
 - The 658 rows without fractions or standard deviations (empty cells).
 - The gap between 3,050 subsamples in the text and 2,012 rows in the sheet.
 
@@ -195,7 +195,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated (exact) and difference for all 1,354 rows |
 | `checks.py` | the supporting observations, no generator needed |
 | `transcribe.py` | rebuilds `sd03.csv` from the workbook in `sources/` (not needed to run the replay) |
-| `screen/` | saved `rngdetect screen` output: the corpus screen's metadata and findings, and the incomplete CPU rerun on the other 20 columns |
+| `screen/` | saved `rngdetect screen` output: the corpus screen's findings and the incomplete CPU rerun on the other 20 columns |
 | `requirements.txt` | `numpy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 
